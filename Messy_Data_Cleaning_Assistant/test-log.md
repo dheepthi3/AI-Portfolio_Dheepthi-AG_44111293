@@ -35,7 +35,7 @@
 | Missing values | 27 | 27 |
 | Invalid emails | 47 | 46 |
 | Invalid dates | 42 | 40 |
-| Invalid phones | 28 | 28 |
+| Invalid phones | 28 | 13 |
 | Completeness | 96.34% | 96.25% |
 
 **Note:** Missing values, most invalid emails, and invalid phones cannot be fixed

@@ -111,6 +111,7 @@ All data is synthetic and contains no real personal information.
 | Date | `May 20, 2025` | `2025-05-20` |
 | City | `Hydrabad` | `Hyderabad` |
 | Date | `2025/04/10` | `2025-04-10` |
+| Phone | 09876543210 | 9876543210 |
 
 ### Results on the sample dataset
 
@@ -120,6 +121,7 @@ All data is synthetic and contains no real personal information.
 | Duplicate rows | 3 | 0 |
 | Invalid dates | 42 | 40 |
 | Invalid emails | 47 | 46 |
+| Invalid phones | 28 | 13 |
 
 Some problems (missing values, impossible dates like `31/13/2025`, invalid phone numbers) cannot be fixed automatically because the correct value is unknown, so the app flags them for manual review instead of guessing.
 
