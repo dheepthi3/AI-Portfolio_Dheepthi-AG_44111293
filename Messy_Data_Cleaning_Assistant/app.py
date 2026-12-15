@@ -92,7 +92,9 @@ def clean_city(value):
         "Bangalore": "Bengaluru",
         "Banglore": "Bengaluru",
         "Bombay": "Mumbai",
-        "Mumabi": "Mumbai"
+        "Mumabi": "Mumbai",
+        "Hydrabad": "Hyderabad"
+    }
     }
 
     return city_mapping.get(city, city)
@@ -105,10 +107,12 @@ def clean_date(value):
     original = str(value).strip()
 
     try:
+        is_year_first = re.match(r"^\d{4}[-/]\d{1,2}[-/]\d{1,2}", original)
+
         parsed_date = pd.to_datetime(
             original,
             errors="coerce",
-            dayfirst=True
+            dayfirst=not is_year_first
         )
 
         if pd.isna(parsed_date):
@@ -341,10 +345,12 @@ def count_invalid_dates(df):
         if date == "":
             continue
 
+        is_year_first = re.match(r"^\d{4}[-/]\d{1,2}[-/]\d{1,2}", date)
+
         parsed_date = pd.to_datetime(
             date,
             errors="coerce",
-            dayfirst=True
+            dayfirst=not is_year_first
         )
 
         if pd.isna(parsed_date):
