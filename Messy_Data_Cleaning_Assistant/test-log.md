@@ -50,9 +50,8 @@ changes the total cell count.
 | 9 | Impossible date | `31/13/2025` | Left unchanged and flagged invalid | ✅ Pass |
 | 10 | Too-short phone | `12345` | Flagged invalid | ✅ Pass |
 | 11 | Email without `@` | `missing-at.com` | Flagged invalid | ✅ Pass |
-| 12 | Year-first date | `2025/04/10` | `2025-04-10` | ❌ Bug found: returned `2025-10-04` (day and month swapped) |
-| 13 | City typo | `Hydrabad` | `Hyderabad` | ❌ Not corrected (city typo list is limited) |
-
+| 12 | Year-first date | `2025/04/10` | `2025-04-10` | ✅ Pass (fixed, all 17 year-first rows verified) |
+| 13 | City typo | `Hydrabad` | `Hyderabad` | ✅ Pass (fixed) |
 ## 5. Bugs Found and Fixes
 
 | Bug | Cause | Fix |
