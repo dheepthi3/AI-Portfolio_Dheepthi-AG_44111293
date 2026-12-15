@@ -70,4 +70,51 @@ This file documents the prompts used with an AI assistant while building the **M
 ## 7. Audit Log
 
 **Prompt:**
-> Add a Generate Cleaning Audit Log button that records each cleaning action (row, column, old value, new value) and lets the user download the log as a
+> Add a Generate Cleaning Audit Log button that records each cleaning action (row, column, old value, new value) and lets the user download the log as a CSV file.
+
+**What it produced:** The audit log table and the `data_cleaning_audit_log.csv` download.
+**What I did:** Ran a cleaning pass and checked that the logged changes matched the data.
+
+---
+
+## 8. Data Visualisation
+
+**Prompt:**
+> Add charts using Streamlit for missing values by column, city-wise record distribution, data quality improvement before and after cleaning, and invalid data comparison.
+
+**What it produced:** The bar charts built with `st.bar_chart`.
+**What I did:** Checked that the charts updated after cleaning and that the labels were readable.
+
+---
+
+## 9. PDF Report
+
+**Prompt:**
+> Use ReportLab to generate a professional PDF report containing the dataset overview, the cleaning operations performed, and the before and after comparison, with a download button.
+
+**What it produced:** The `create_pdf_report` function and the Download Professional PDF Report button.
+**What I did:** Downloaded the PDF, opened it, and checked that the tables and numbers were correct.
+
+---
+
+## 10. Testing, Bug Fixes and Documentation
+
+**Prompt:**
+> Review my project for bugs. Check that the cleaning results are correct and tell me if anything is wrong in the date handling.
+
+**What it produced:** Found that year-first dates such as 2025/04/10 were converted to 2025-10-04 (day and month swapped) because day-first parsing was applied to every format.
+**What I did:** Applied the fix so year-first dates are parsed separately, and recorded the issue in `test-log.md`.
+
+**Prompt:**
+> Write a README for this project with features, technologies, setup steps, sample dataset description, screenshots and future enhancements.
+
+**What it produced:** The first version of `README.md`.
+**What I did:** Corrected the structure section, added the screenshots, and fixed the captions to match the images.
+
+---
+
+## Reflection
+
+- **What worked well:** AI helped me build the cleaning functions and the Streamlit layout quickly, and helped me find a date-parsing bug I had missed.
+- **What I had to verify myself:** Every cleaning rule and every number in the Before/After comparison, because AI-generated code can look correct and still give wrong results (for example the date bug).
+- **What I learned:** Data cleaning needs testing on real edge cases, ambiguous formats such as day-first versus month-first dates need clear assumptions, and a rule-based approach can be more reliable than an AI API for a simple, repeatable task.
