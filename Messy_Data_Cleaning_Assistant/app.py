@@ -77,6 +77,9 @@ def clean_phone(value):
     if len(digits) == 12 and digits.startswith("91"):
         return digits[2:]
 
+    if len(digits) == 11 and digits.startswith("0"):
+        return digits[1:]
+
     return original
 
 
