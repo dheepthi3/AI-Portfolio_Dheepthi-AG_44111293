@@ -95,7 +95,6 @@ def clean_city(value):
         "Mumabi": "Mumbai",
         "Hydrabad": "Hyderabad"
     }
-    }
 
     return city_mapping.get(city, city)
 
