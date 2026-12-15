@@ -65,15 +65,15 @@ changes the total cell count.
 
 | # | Feature | Result |
 |---|---------|--------|
-| 14 | Upload your own CSV file | ⬜ To test |
-| 15 | Manual corrections: approve suggestions, then apply | ⬜ To test |
-| 16 | Remove Duplicate Records button | ⬜ To test |
-| 17 | Reset to Original Dataset button | ⬜ To test |
-| 18 | Generate Cleaning Audit Log and download CSV | ⬜ To test |
-| 19 | Smart Data Analysis ("Analyze My Dataset") | ⬜ To test |
-| 20 | Download Professional PDF Report opens correctly | ⬜ To test |
-| 21 | Download Cleaned Dataset (CSV) | ⬜ To test |
-| 22 | Charts display correctly | ⬜ To test |
+| 14 | Upload your own CSV file|✅ To test |
+| 15 | Manual corrections: approve suggestions, then apply |✅ To test |
+| 16 | Remove Duplicate Records button | ✅ To test |
+| 17 | Reset to Original Dataset button | ✅  To test |
+| 18 | Generate Cleaning Audit Log and download CSV | ✅  To test |
+| 19 | Smart Data Analysis ("Analyze My Dataset") | ✅  To test |
+| 20 | Download Professional PDF Report opens correctly | ✅  To test |
+| 21 | Download Cleaned Dataset (CSV) | ✅  To test |
+| 22 | Charts display correctly | ✅  To test |
 
 ## 7. Known Limitations
 
