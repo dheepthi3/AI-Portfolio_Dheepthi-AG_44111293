@@ -637,8 +637,13 @@ if uploaded_file is not None:
 
 elif use_sample:
 
-    sample_path = "data/messy_contacts.csv"
+            sample_path = os.path.join(
+        os.path.dirname(os.path.abspath(__file__)),
+        "data",
+        "messy_contacts.csv"
+    )
 
+if os.path.exists(sample_path):
     if os.path.exists(sample_path):
 
         source_name = "messy_contacts.csv"
@@ -653,7 +658,7 @@ elif use_sample:
         except Exception as error:
             st.error(f"Unable to read sample dataset: {error}")
 
-    else:
+else:
         st.error("Sample dataset not found. Check the data folder.")
 
 
