@@ -635,31 +635,27 @@ if uploaded_file is not None:
     except Exception as error:
         st.error(f"Unable to read CSV file: {error}")
 
-elif use_sample:
 
-            sample_path = os.path.join(
+elif use_sample:
+    sample_path = os.path.join(
         os.path.dirname(os.path.abspath(__file__)),
         "data",
         "messy_contacts.csv"
     )
 
-if os.path.exists(sample_path):
-    if os.path.exists(sample_path):
-
+    if os.path.isfile(sample_path):
         source_name = "messy_contacts.csv"
-
         try:
             df = pd.read_csv(
                 sample_path,
                 dtype=str,
                 keep_default_na=False
             )
-
         except Exception as error:
             st.error(f"Unable to read sample dataset: {error}")
-
-else:
+    else:
         st.error("Sample dataset not found. Check the data folder.")
+
 
 
 # ==================================================
