@@ -23,6 +23,23 @@ A Python web application built with **Streamlit** and **Pandas** that cleans mes
 - Pandas
 - ReportLab
 
+
+## 🎓 Skills Learned
+
+Through this project, I gained practical experience in:
+
+- **Python Programming:** Writing functions, handling errors, and developing applications.
+- **Data Cleaning:** Handling missing values, removing duplicates, and standardizing inconsistent data.
+- **Pandas:** Reading, processing, transforming, and analyzing datasets.
+- **Streamlit:** Building interactive web applications and dashboards.
+- **Data Visualization:** Creating charts to understand data quality and patterns.
+- **Prompt Engineering:** Designing effective AI prompts to generate useful coding suggestions.
+- **Debugging:** Identifying errors, understanding error messages, and fixing Python bugs.
+- **Git and GitHub:** Managing project files, committing changes, and maintaining repositories.
+- **Deployment:** Deploying Python applications using Streamlit Community Cloud.
+- **Problem Solving:** Developing solutions for real-world messy data problems.
+
+
 ## 📁 Project Structure
 
 ```text
